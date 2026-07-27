@@ -44,13 +44,8 @@
 
 **Source:** [Facebook Reel](https://www.facebook.com/reel/1647240563496423)
 
+## 📽️ Video Reference
 
-<iframe 
-  src="https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/reel/1647240563496423&show_text=0&width=560" 
-  width="560" 
-  height="315" 
-  style="border:none;overflow:hidden" 
-  scrolling="no" 
-  frameborder="0" 
-  allowfullscreen="true">
-</iframe>
+[![Video Thumbnail](https://via.placeholder.com/600x400/1a1a2e/ffffff?text=📹+Click+to+Watch+Video)](https://www.facebook.com/reel/1647240563496423)
+
+*Click the image above to watch the Facebook Reel*
